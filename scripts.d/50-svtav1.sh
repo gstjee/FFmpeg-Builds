@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Use specific release:
-SCRIPT_URL="https://github.com/gstjee/SVT-AV1_hybrid/releases/download/h_v2.33/svt-av1-hybrid-static.tar.gz"
+SCRIPT_URL="https://github.com/gstjee/SVT-AV1_hybrid/releases/download/h_v3.0/svt-av1-hybrid-static.tar.gz"
 
 # Or directly pick from dist/ (avoid it as next FFMPEG Build run will fetch from cache due to same URL)
 #   SCRIPT_URL="https://raw.githubusercontent.com/gstjee/SVT-AV1_hybrid/main/dist/svt-av1-hybrid-static.tar.gz"
